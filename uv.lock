@@ -634,7 +634,7 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.13.4,<3" },
     { name = "requests", specifier = ">=2.34.2,<3" },
     { name = "streamlit", specifier = ">=1.60.0,<2" },
-    { name = "streamlit-gettext", specifier = ">=0.1.2,<0.2" },
+    { name = "streamlit-gettext", specifier = ">=0.1.2,<0.3" },
 ]
 
 [package.metadata.requires-dev]
@@ -1278,14 +1278,14 @@ wheels = [
 
 [[package]]
 name = "streamlit-gettext"
-version = "0.1.2"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "streamlit" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f7/3b/273dd64775f1895e587f8398116a93726f73c9f903b4f025002aed7216ee/streamlit_gettext-0.1.2.tar.gz", hash = "sha256:a3bf470a7ecfc8a4a51baeaa8730ff6ee5fe173c522c831f87ce7af7ce70401f", size = 4361, upload-time = "2026-10-28T07:14:04.201Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6c/f6/ec22cf66be72f8ba7757fb0db82bc0d18380bb7e153105791352c196349d/streamlit_gettext-0.2.0.tar.gz", hash = "sha256:4cfcd3a663a3e522bdb313c53c02c7752e35829d5abd07a76262c338c4084a65", size = 5145, upload-time = "2026-11-17T11:20:02.714Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/03/af/00af038dd1995deae88ff50d3b2593f4b7bde11bc37bf5278e90f0a917a5/streamlit_gettext-0.1.2-py3-none-any.whl", hash = "sha256:e406ed60735b275422f550083d16b14dc007532ea9643767d9760098ff0162e0", size = 4437, upload-time = "2026-10-28T07:14:03.071Z" },
+    { url = "https://files.pythonhosted.org/packages/55/42/233bbea9c54b7182d5bfbc9a34f97b2ab7ea245103fd7ed116cdc02072e2/streamlit_gettext-0.2.0-py3-none-any.whl", hash = "sha256:6aeb447b847aeab7fc0249e44b5eae4515684305a7237936bd57dbf4be9d4756", size = 5178, upload-time = "2026-11-17T11:20:01.316Z" },
 ]
 
 [[package]]
