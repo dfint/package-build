@@ -10,7 +10,7 @@ dependencies = [
     "streamlit>=1.60.0,<2",
     "requests>=2.34.2,<3",
     "pydantic>=2.13.4,<3",
-    "loguru>=0.7.3,<0.8",
+    "loguru>=0.7.3,<0.9",
     "streamlit-gettext>=0.1.2,<0.2",
 ]
 
