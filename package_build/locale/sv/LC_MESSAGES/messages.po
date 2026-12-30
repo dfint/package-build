@@ -5,6 +5,7 @@
 # 
 # Translators:
 # Daniel Nylander <po@danielnylander.se>, 2026
+# Mikhail M (insolor), 2026
 # 
 #, fuzzy
 msgid ""
@@ -12,7 +13,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2024-07-22 14:54+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
+"Last-Translator: Mikhail M (insolor), 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/dwarf-fortress-translation/teams/22396/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -100,7 +101,7 @@ msgid "Downloading font file..."
 msgstr "Hämtar typsnittsfil…"
 
 msgid "Downloading encoding config..."
-msgstr "Hämtar teckenkodningskonfiguration…"
+msgstr "Hämtar inställningar för teckenkodning…"
 
 msgid "Package files available to download"
 msgstr "Paketfiler som kan hämtas"
@@ -127,7 +128,7 @@ msgid "Download"
 msgstr "Hämta"
 
 msgid "Getting hook metadata..."
-msgstr "Hämtar metadata för insticksmodulen…"
+msgstr "Hämtar insticksmetadata…"
 
 msgid "Getting dictionary metadata..."
 msgstr "Hämtar metadata för ordlistan…"
